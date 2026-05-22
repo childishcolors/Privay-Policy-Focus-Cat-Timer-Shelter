@@ -1,42 +1,38 @@
 Privacy Policy
+Effective Date: May 13, 2026
 
-Last updated: February 23, 2026
+focus cat timer shelter ("we," "us," or "our") operates the application (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
-Focus Cat Timer Shelter is developed and operated by the App developer ("we", "us", or "our"). This Privacy Policy explains how we handle information when you use our App.
+1. Information Collection and Use
+We do not require any user account or registration to use the Service. We do not collect any personal information that can directly identify you (such as your name, email address, or phone number).
 
-Information We Collect
+Data Stored Locally
+The Service allows you to take notes and view calculation history. This data is stored locally on your device only. We do not have access to your notes, history, or any other content you create within the app.
 
-The App is designed with your privacy in mind. We do not collect, store, or share any personal information. All game data — including your focus session history, points, cats, and settings — is stored locally on your device using on-device storage and is never transmitted to our servers.
+2. Third-Party Service Providers (Advertising)
+We use third-party Service Providers to show advertisements to you to help support and maintain our Service.
 
-In-App Purchases
+Google AdMob
+We use Google AdMob to deliver advertisements. Google AdMob may use device identifiers (such as the Apple IDFA or Android Advertising ID) to serve personalized ads based on your interests.
 
-The App offers optional in-app purchases (star packs and Pro subscriptions) processed through Apple's App Store. Purchase transactions are handled entirely by Apple and RevenueCat, our subscription management provider. We do not have access to your payment information. Please refer to Apple's and RevenueCat's privacy policies for details on how they handle transaction data:
+For more information on how Google uses your data, please visit: How Google uses information from sites or apps that use our services.
 
-    Apple: https://www.apple.com/legal/privacy/
-    RevenueCat: https://www.revenuecat.com/privacy/
+App Tracking Transparency (iOS Users)
+On iOS devices, we request your permission to track your activity across other companies' apps and websites for advertising purposes. If you decline this request, Google AdMob will still show ads, but they will not be personalized to your interests.
 
-Notifications
+3. Data Retention
+Because we do not collect personal data, we do not retain any of your data on our servers. Any data you create (notes, history) remains on your device until you delete the app or clear the app's cache.
 
-The App may request permission to send local notifications (e.g., a daily morning reminder and focus session completion alerts). These notifications are generated entirely on your device and do not involve any external servers.
+4. Children's Privacy
+Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13.
 
-Analytics and Tracking
+5. Security of Data
+The security of your data is important to us. While we do not store your data on our servers, we encourage you to use the built-in security features of your mobile device (such as passcodes or biometric locks) to protect the data stored locally within the app.
 
-We do not use any analytics services, tracking tools, or advertising SDKs. The App does not track your activity or share data with third parties.
+6. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date" at the top.
 
-Children's Privacy
+7. Contact Us
+If you have any questions about this Privacy Policy, please contact us:
 
-The App does not knowingly collect any personal information from children. Since no personal data is collected from any user, the App is suitable for all ages.
-
-Data Storage and Security
-
-All App data is stored locally on your device. If you delete the App, all associated data will be permanently removed. We do not maintain any external databases or servers that store your information.
-
-Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. Any changes will be reflected by an updated date at the top of this page. Continued use of the App after changes constitutes acceptance of the updated policy.
-
-Contact Us
-
-If you have any questions about this Privacy Policy, please contact us at:
-
-childishcolors@gmail.com
+By Email: childishcolors@gmail.com
